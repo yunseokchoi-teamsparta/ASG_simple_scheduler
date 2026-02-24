@@ -8,8 +8,109 @@ body {
 }
 
 .container {
-    max-width: 720px;
+    max-width: 960px;
     margin: 0 auto;
+}
+
+.layout {
+    display: grid;
+    grid-template-columns: 220px 1fr;
+    gap: 20px;
+    align-items: start;
+}
+
+/* --- 월간 캘린더 --- */
+
+.calendar {
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+    padding: 12px;
+    position: sticky;
+    top: 20px;
+}
+
+.cal-nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 8px;
+}
+
+.cal-nav button {
+    background: none;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    cursor: pointer;
+    padding: 2px 8px;
+    font-size: 0.85rem;
+}
+
+.cal-nav button:hover { background: #eee; }
+
+.cal-title {
+    font-weight: 700;
+    font-size: 0.95rem;
+}
+
+.cal-grid {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    text-align: center;
+    font-size: 0.75rem;
+}
+
+.cal-dow {
+    font-weight: 600;
+    color: #888;
+    padding: 4px 0;
+}
+
+.cal-dow.weekend { color: #d94a4a; }
+
+.cal-day {
+    padding: 3px 0;
+    color: #666;
+}
+
+.cal-day.today {
+    font-weight: 700;
+    color: #4a90d9;
+}
+
+.cal-day.other-month {
+    color: #ccc;
+}
+
+.week-row {
+    display: contents;
+    cursor: pointer;
+}
+
+.week-row:hover .cal-day:not(.other-month) {
+    background: #f0f7ff;
+}
+
+.week-row.selected .cal-day:not(.other-month) {
+    background: #4a90d9;
+    color: #fff;
+    border-radius: 3px;
+}
+
+.week-row.selected .cal-day.today {
+    color: #fff;
+    font-weight: 700;
+}
+
+/* --- 반응형 --- */
+
+@media (max-width: 640px) {
+    .layout {
+        grid-template-columns: 1fr;
+    }
+    .calendar {
+        position: static;
+    }
 }
 
 h1 {
