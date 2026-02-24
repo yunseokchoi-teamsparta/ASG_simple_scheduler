@@ -1,0 +1,149 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+    font-family: -apple-system, "Pretendard", sans-serif;
+    background: #f5f5f5;
+    color: #333;
+    padding: 20px;
+}
+
+.container {
+    max-width: 720px;
+    margin: 0 auto;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 1.5rem;
+}
+
+.week-nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 20px;
+}
+
+.week-nav button {
+    padding: 6px 14px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    background: #fff;
+    cursor: pointer;
+    font-size: 0.9rem;
+}
+
+.week-nav button:hover { background: #eee; }
+
+#week-label {
+    font-weight: 700;
+    font-size: 1.1rem;
+    min-width: 200px;
+    text-align: center;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #fff;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+}
+
+th, td {
+    padding: 10px 6px;
+    text-align: center;
+    border: 1px solid #e0e0e0;
+    font-size: 0.85rem;
+}
+
+thead th {
+    background: #4a90d9;
+    color: #fff;
+    font-weight: 600;
+}
+
+thead th.weekend { background: #d94a4a; }
+
+tbody tr { cursor: pointer; }
+tbody tr:hover { background: #f0f7ff; }
+tbody tr.active { background: #e8f0fe; }
+
+tbody td.name-cell {
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+tbody td.name-cell.selected {
+    background: #4a90d9;
+    color: #fff;
+}
+
+input[type="checkbox"] {
+    width: 18px;
+    height: 18px;
+    cursor: pointer;
+}
+
+input[type="checkbox"]:disabled {
+    cursor: default;
+    opacity: 0.3;
+}
+
+tfoot td {
+    font-weight: 700;
+    background: #fafafa;
+}
+
+tfoot td.highlight {
+    background: #fff3cd;
+    color: #856404;
+}
+
+.best-day {
+    text-align: center;
+    margin-top: 16px;
+    padding: 12px;
+    background: #d4edda;
+    border-radius: 8px;
+    font-weight: 600;
+    color: #155724;
+    display: none;
+}
+
+.best-day.show { display: block; }
+
+.btn-group {
+    display: flex;
+    gap: 8px;
+    justify-content: center;
+    margin-top: 16px;
+}
+
+.btn-group button {
+    padding: 8px 20px;
+    border: none;
+    border-radius: 6px;
+    font-size: 0.9rem;
+    cursor: pointer;
+}
+
+.btn-save {
+    background: #4a90d9;
+    color: #fff;
+}
+
+.btn-save:hover { background: #3a7bc8; }
+
+.btn-clear {
+    background: #dc3545;
+    color: #fff;
+}
+
+.btn-clear:hover { background: #c82333; }
+
+.btn-group { display: none; }
+.btn-group.show { display: flex; }

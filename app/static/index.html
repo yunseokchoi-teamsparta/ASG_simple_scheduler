@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>주간 모임일정 투표</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>주간 모임일정 투표</h1>
+
+        <div class="week-nav">
+            <button id="prev-week">&larr; 이전 주</button>
+            <span id="week-label"></span>
+            <button id="next-week">다음 주 &rarr;</button>
+        </div>
+
+        <table id="vote-table">
+            <thead>
+                <tr id="header-row">
+                    <th>이름</th>
+                </tr>
+            </thead>
+            <tbody id="vote-body"></tbody>
+            <tfoot>
+                <tr id="total-row">
+                    <td>합계</td>
+                </tr>
+            </tfoot>
+        </table>
+
+        <div id="best-day" class="best-day"></div>
+    </div>
+
+    <script src="/static/app.js"></script>
+</body>
+</html>
